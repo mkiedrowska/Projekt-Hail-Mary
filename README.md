@@ -1,6 +1,6 @@
-# [Tytuł projektu]
+# [Projekt Hail Mary - porównanie treści scenariusza i powieści] 
 
-**Zespół:** [imię i nazwisko], [imię i nazwisko]
+**Zespół:** [Marta Kiedrowska], [Milena Majkut]
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
 **Strona projektu:** [adres z GitHub Pages, np. https://nazwa-konta.github.io/nazwa-repozytorium/]
 
