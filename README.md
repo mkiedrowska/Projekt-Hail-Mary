@@ -18,12 +18,12 @@ Wypełniajcie kartę na bieżąco. Pola 1–4 przygotowujecie na start, resztę 
 ### 1. Zjawisko i pytanie badawcze
 *O co pytam?*
 
-[Wpisz jedno główne pytanie badawcze i jedno lub dwa pytania pomocnicze.]
+[W jaki sposób różni się scenariusz Drewa Goddarda od oryginału powieści Andy'ego Weira?]
 
 ### 2. Pojęcie lub teoria
 *Co oświetli wynik?*
 
-[Np. horyzont oczekiwań, wspólnoty interpretacyjne, kapitał kulturowy, ramowanie, teoria adaptacji.]
+[teoria porównawcza, wspólnoty interpretacyjne, teoria adaptacji]
 
 ### 3. Źródło tekstów
 *Skąd, ile i czy wolno pobrać?*
@@ -38,7 +38,7 @@ Jak pobrać: [przepisy](docs/przepisy/README.md) (plik, API, YouTube, scraping).
 ### 4. Jednostka analizy
 *Cały tekst czy fragment?*
 
-[Np. scena, rozdział, akapit, komentarz, recenzja.]
+[scenariusz Drewa Goddarda, powieść Andy'ego Weira]
 
 ### 5. Karta kodowa
 *Pola, kategorie, definicje.*
