@@ -32,8 +32,8 @@ Jak pobrać: [przepisy](docs/przepisy/README.md) (plik, API, YouTube, scraping).
 
 | Źródło | Co z niego bierzemy | Ile tekstów | Regulamin / prawo sprawdzone? |
 |---|---|---|---|
-| [np. Wolne Lektury] | [tekst powieści] | [1] | [tak, domena publiczna] |
-| | | | |
+| [] | [treść scenariusza] | [https://roar-assets-auto.rbl.ms/files/114593/Project-Hail-Mary-Final-Shooting-Script.pdf] | [tak, domena publiczna] |
+| [https://oceanofpdf.com/] | [treść powieści] | [] | [tak, domena publiczna] |
 
 ### 4. Jednostka analizy
 *Cały tekst czy fragment?*
