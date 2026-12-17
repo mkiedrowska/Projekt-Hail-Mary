@@ -63,7 +63,7 @@ Kategorie budujecie z czytania próbki, zanim napiszecie prompt: jak czytać i i
 ### 8. Analiza i porównania
 *Z czym porównam? Co policzę zwykłym liczeniem słów?*
 
-[porównanie treści scenariusz vs. powieść = podział na sceny vs. podział na rozdziały]
+[porównanie treści: scenariusz vs. powieść = podział na sceny vs. podział na rozdziały]
 
 ### 9. Etyka i prawo
 *Dane osobowe, prawa autorskie, wybór modelu.*
