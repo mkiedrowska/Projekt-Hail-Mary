@@ -56,7 +56,7 @@ Kategorie budujecie z czytania próbki, zanim napiszecie prompt: jak czytać i i
 [Np. losowa próba 50 tekstów kodowana ręcznie bez patrzenia na wynik modelu; procent zgodności i kappa Cohena.]
 
 ### 7. Wizualizacja
-*Jaki wykres odpowie na pytanie?*
+*Jakie są relację między postaciami w filmie i książce?*
 
 [Jeden wykres, jedno pytanie.]
 
