@@ -53,17 +53,17 @@ Kategorie budujecie z czytania próbki, zanim napiszecie prompt: jak czytać i i
 ### 6. Walidacja
 *Ile tekstów sprawdzę ręcznie?*
 
-[Np. losowa próba 50 tekstów kodowana ręcznie bez patrzenia na wynik modelu; procent zgodności i kappa Cohena.]
+[1 scenariusz Drewa Goddarda, 1 powieść Andy'ego Weira]
 
 ### 7. Wizualizacja
 *Na jakie pytanie odpowiada wykres?*
 
-[Jakie są relację między postaciami w filmie i książce?]
+[Jakie są różnice między postaciami w filmie i książce?]
 
 ### 8. Analiza i porównania
 *Z czym porównam? Co policzę zwykłym liczeniem słów?*
 
-[Np. epoki, wersje, postaci; Korpusomat.]
+[porównanie treści scenariusz vs. powieść = podział na sceny vs. podział na rozdziały]
 
 ### 9. Etyka i prawo
 *Dane osobowe, prawa autorskie, wybór modelu.*
